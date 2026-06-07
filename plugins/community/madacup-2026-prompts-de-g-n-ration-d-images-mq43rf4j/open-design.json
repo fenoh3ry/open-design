@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "madacup-2026-prompts-de-g-n-ration-d-images-mq43rf4j",
+  "title": "MADACUP 2026 — Prompts de Génération d'Images",
+  "version": "0.1.0",
+  "description": "> Document de référence pour générer toutes les affiches/visuels MADACUP > **À utiliser avec : Midjourney v6, DALL-E 3, Stable Diffusion, Flux, ou tout outil IA d'image**",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "candidateId": "35453a76-b1a3-4e70-ad37-89fc03aec33f",
+  "projectId": "2d5a0027-14ef-4960-b261-f5b559a3ee69",
+  "runId": "34054529-3eb2-486b-ba51-6bf4524e759a",
+  "conversationId": "b9bd0e3c-1fe1-4447-9909-01525c4dc38d",
+  "provenance": {
+    "summary": "Detected from mq43pm4y-PROMPTS_AFFICHES_COMPLET.md after a successful run.",
+    "detectedAt": 1780856078781
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mq43pm4y-PROMPTS_AFFICHES_COMPLET.md",
+      "label": "mq43pm4y-PROMPTS_AFFICHES_COMPLET.md",
+      "size": 35846,
+      "copied": true
+    }
+  ]
+}
